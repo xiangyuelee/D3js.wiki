@@ -81,3 +81,24 @@ Welcome to the D3js wiki!
 ### </script>
 ### </body>
 ### </html>
+
+## 3. D3.js로 SVG 다루기
+### * SVG(Scalable Vector Graphics): 2차원 벡터 그래픽을 표현하기 위한 XML 기반의 파일 형식
+###   오픈 표준의 벡터 그래픽 파일 형식
+
+### SVG의 특징
+### * XML로 기술
+### * 웹브라우저 상에서 열람 가능
+### * 문서 편집기 등에서 편집 가능
+### * 하이퍼링크를 이미지에 걸거나 자바스크립트 등과 연동 가능
+### * 벡터 그래픽스이므로 확대나 축소를 해도 화질에는 변화 없음
+### SVG로 원 그리기
+### <!DOCTYPE html>
+### <html>
+### <body>
+### <svg height="100" width="100">
+###   <circle cx="50" cy="50" r="40" stroke="black" stroke-width="3" fill="red"/>
+###    SVG가 당신의 브라우저에서 지원하지 않습니다.
+### </svg>
+### </body>
+### </html>
