@@ -11,3 +11,27 @@ Welcome to the D3js wiki!
 ### * Firefox 4 이상
 ### * Safari 5 이상
 ### * 구글 크롬 모든 버전
+
+# D3.js에서 활용 가능한 데이터
+### * tsv
+### * csv 
+### * json (javascript object notation)
+### * html / txt...
+### * svg / xml
+
+# HTML5 기반의 데이터 시각화하기
+## 1. CSV 형식 파일 불러오기
+### <!DOCTYPE html>
+### <html lang="ko">
+### <head>
+### <meta charset="utf-8">
+### <title> csv 파일 불러오기 </title>
+### </head>
+### <body>
+### <script type = "text/javascript">
+###    d3.csv("cook.csv", function(data){
+###           console.log(data);});
+### </script>
+### </body>
+### </html>
+
