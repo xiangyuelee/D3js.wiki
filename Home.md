@@ -1,6 +1,6 @@
 Welcome to the D3js wiki!
 # D3.js란
-### * 주어진 데이터를 시각적으로 표현하는 자바스크립트 라이브러리
+#### * 주어진 데이터를 시각적으로 표현하는 자바스크립트 라이브러리
 ### * D3.js 갤러리 [D3.js 갤러리](https://github.com/d3/d3/wiki/Gallery)
 ### * D3.js 홈페이지 [D3js.org](https://www.d3js.org)
 ### * D3.js는 그래프를 그리는 기능이 아니라 데이터를 처리하여 어디에 그릴 것인가를 좌표나 넓이 등으로 반환
