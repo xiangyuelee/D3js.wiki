@@ -29,9 +29,55 @@ Welcome to the D3js wiki!
 ### </head>
 ### <body>
 ### <script type = "text/javascript">
-###    d3.csv("cook.csv", function(data){
+###    d3.csv("./cook.csv", function(data){
 ###           console.log(data);});
 ### </script>
 ### </body>
 ### </html>
 
+## 2. Json 형식 파일 불러오기
+### Json: Javascript Object Notation
+### (속성-값) 쌍으로 이루어진 데이터 오브젝트를 전달하기 위해 인간이 읽을 수 있는 텍스트를 사용하는 개방형 표준 포맷
+### 비동기 브라우저-서버 통신(AJAX)을 위한 주요 데이터 포맷
+### XML(AJAX가 사용)을 대체함
+### 인터넷에서 자료를 주고받을 때 그 자료를 표현하는 방법
+### 
+## JSON 특징
+### *자바스크립트로부터 파생
+### *자료의 종류에 제한이 없음
+### *프로그래밍 언어나 플랫폼에 독립적으로 사용할 수 있음 (서로 다른 시스템 사이에서 객체 교환에 용이함)
+### *구문분석 및 JSON 데이터 생성을 위한 코드는 수많은 프로그래밍 언어에서 쉽게 이용 가능
+### * 텍스트로 이루어져 있어 읽고 쓰기 쉬움
+
+## JSON 장점
+### *Javascript에서 eval 명령으로 곧바로 사용 가능
+### *eval 명령은 외부에서 악성 코드가 유입될 가능성 있음
+### * 최신 웹 브라우저에 내장된 JSON 전용 파서 기능을 사용하는 것이 안전하고 빠름
+
+## JSON 예제 (hong.json)
+### {
+###    "이름" : "홍길여",
+###    "나이" : 25,
+###    "성별" : "여",
+###    "주소" : "충남 천안시 한국기술교육대",
+###    "특기" : ["배드민턴", "탁구"],
+###    "가족관계" : {"#":2, "아버지": "봉산" "소이":""},
+###    "회사" : "스토리조아"
+### }
+
+## JSON 로드 예제
+### <!DOCTYPE html>
+### <html>
+### <head>
+### <meta charset="utf-8">
+### <title> D3: Loading data from a json file </title>
+### <script src="https://d3js.org/d3.v3.min.js"></script>
+### </head>
+### <body>
+### <script type="text/javascript">
+###    d3.csv("./hong.json", function(data){
+###      console.log(data);
+###    });
+### </script>
+### </body>
+### </html>
